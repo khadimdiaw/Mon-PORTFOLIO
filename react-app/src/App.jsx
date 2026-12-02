@@ -274,7 +274,7 @@ function Hero() {
           <div className="visual-orbit orbit-two" />
           <div className="portrait-frame">
             <img
-              src="/images/khadim-diaw.png"
+              src={`${import.meta.env.BASE_URL}images/khadim-diaw.png`}
               alt="Portrait de Khadim Diaw"
               fetchPriority="high"
             />
