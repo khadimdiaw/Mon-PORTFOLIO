@@ -141,10 +141,16 @@ const education = [
     detail: 'Formation scientifique et raisonnement analytique.',
   },
   {
-    date: '2021 — 2023',
-    title: 'Université Gaston Berger',
-    place: 'UFR Sciences Appliquées et Technologies',
-    detail: 'Mathématiques appliquées aux sciences sociales.',
+    date: '2021 — 2022',
+    title: 'Licence 1 — Mathématiques appliquées aux sciences sociales',
+    place: 'Université Gaston Berger — UFR Sciences Appliquées et Technologies',
+    detail: 'Première année de formation en mathématiques appliquées aux sciences sociales.',
+  },
+  {
+    date: '2022 — 2023',
+    title: 'Licence 2 — Mathématiques appliquées aux sciences sociales',
+    place: 'Université Gaston Berger — UFR Sciences Appliquées et Technologies',
+    detail: 'Spécialité informatique.',
   },
   {
     date: 'Aujourd’hui',
